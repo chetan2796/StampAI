@@ -28,7 +28,6 @@ stampai/static/generated/
 live_agent.py
 /main.py
 /index.html
-PRD_details.md
 arlen/
 *.rb
 
