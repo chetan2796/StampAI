@@ -1,0 +1,39 @@
+# Environments
+.env
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Flask database/session files
+stampai/instance/
+stampai/stampai.db
+instance/
+*.sqlite3
+
+# Logs
+*.log
+stampai/server.log
+
+# Generated user PDFs
+stampai/static/generated/
+
+# Outdated / Unrelated Hackathon Files
+live_agent.py
+/main.py
+/index.html
+PRD_details.md
+arlen/
+*.rb
+
+# IDE folders & OS specifics
+.vscode/
+.idea/
+.DS_Store
+.gemini/
