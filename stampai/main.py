@@ -50,7 +50,7 @@ def load_user(user_id):
 # Ensure tables and generated directory exists
 with app.app_context():
     db.create_all()
-os.makedirs("static/generated", exist_ok=True)
+os.makedirs(os.path.join(os.path.dirname(__file__), 'static', 'generated'), exist_ok=True)
 
 @app.route('/login', methods=['GET', 'POST'])
 def login():
@@ -157,4 +157,6 @@ def generate_pdf():
         return jsonify({"error": str(e)}), 500
 
 if __name__ == '__main__':
-    app.run(debug=True, port=5000)
+    debug = os.getenv('FLASK_DEBUG', 'false').lower() == 'true'
+    port = int(os.getenv('PORT', 5000))
+    app.run(debug=debug, host='0.0.0.0', port=port)
